@@ -67,28 +67,25 @@ PhysicsCalculator contains many of the functions for calculating the analyses of
 TrajectoryTracker converts the bounding boxes into a trajectory to be used in the PhysicsCalculator.
 VideoProcessor takes a given video and breaks it down into frames. It is also where many of the other classes are instantiated and used to process the results.
 
-
 # Section 3 Testing:
  here you give screen shots of you running the various stages of the program as detailed here: 
 
-## section 3.1: starting application
+## section 3.1: Starting Application
+![Screenshot_20241202-193610](https://github.com/user-attachments/assets/76881d0a-c804-429f-820a-3439b18a371a)
 
+![Screenshot_20241202-193852](https://github.com/user-attachments/assets/326ca311-20fa-4434-bc9e-65ea72546382)
 
-FIGURE HERE
-screenshot 3.1a= showing icon and resulting starting GUI.
-FIGURE HERE
-screenshot 3.1b= the image being viewed in your application that was just loaded.
+## section 3.2 Usage
+To use the application, click on Select Video and choose a video from your camera roll. Then, simply hit upload and the analysis will begin. You can alternatively click Start to record a video and then again hit upload to analyze it.
 
-## section 3.2: use-step 1    you need to discuss your results….discuss the steps involved in using the Android application including how the image or images are taken using the Android camera and the results.
-FIGURE HERE
-### screenshot 3.2a = screen shot of active image in your application you are going to process
+Active Video
+Click on Select Video and select a video from your Camera Roll
+![Screenshot_20241202-194120](https://github.com/user-attachments/assets/6d38b1f0-685c-4a33-b774-5506d32a519a)
 
-FIGURE HERE
-### screenshot 3.2b = screen shot of showing results of running your program. 
+Click on Upload
 
-FIGURE HERE
-### screenshot 3.2c AND MORE = more screen shots as needed to demonstrate the steps involved in using this application.
-
+### Results 
+![Screenshot_20241202-194312](https://github.com/user-attachments/assets/d62d572f-4a95-40bb-b269-854f48514f54)
 
 # Section 4 Comments 
 Optional any comments you have regarding your code (necessary if you code is not working, you need to tell me in detail what the problem is or what is missing)
