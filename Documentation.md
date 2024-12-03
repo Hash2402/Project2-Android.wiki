@@ -98,5 +98,5 @@ The optimal path calculation tests angles in different intervals, meaning that o
 
 
 # Section 5 Youtube video
-Link: `https://youtu.be/ynHgOYqxcXM4`
+[https://youtu.be/ynHgOYqxcXM4](https://youtu.be/ynHgOYqxcXM4)
 
