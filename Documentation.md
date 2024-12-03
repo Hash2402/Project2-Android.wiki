@@ -1,6 +1,5 @@
-# Project 2 -   
-Name: ________________________
-Email: ___l@l.com________________________
+# Project 2
+Names: Harsh Sharma, Jagjot Nijjar, Jaskaran Singh Sabharwal
 
 # Section 1 Execution Instructions: 
 
@@ -88,7 +87,15 @@ Click on Upload
 ![Screenshot_20241202-194312](https://github.com/user-attachments/assets/d62d572f-4a95-40bb-b269-854f48514f54)
 
 # Section 4 Comments 
-Optional any comments you have regarding your code (necessary if you code is not working, you need to tell me in detail what the problem is or what is missing)
+The core functionality of the application is there though some of the implementation details are lacking or missing. 
+The start value is simply the first detection as opposed to the first detection that fits the parabolic shape.
+The parabola fitting itself uses Least Squares Regression as opposed to an algorithm that filters out outliers.
+The ball position is sampled independently of the hoop position so significant movements of the camera will reduce the accuracy of the system.
+The model itself is not the best and requires tuning the confidence threshold to get a good set of detections.
+Due to the hardware, the frame-by-frame sampling has to be done at a relatively low framerate to get the result in a reasonable time. We used a framerate of 10 which means a video at a higher framerate loses some of the details, overall resulting in less points on the trajectory and less likely results.
+As a result of this, the velocity and angle in the results may not be accurate.
+The optimal path calculation tests angles in different intervals, meaning that occasionally the optimal path might be missed when testing different proposed angles.
+
 
 # Section 5 Youtube video
 Link: `https://youtu.be/ynHgOYqxcXM4`
